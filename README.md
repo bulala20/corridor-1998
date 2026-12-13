@@ -3,7 +3,7 @@
 一款运行在浏览器中的 **3D 写实中式世纪末心理恐怖游戏**，打包为 **零外部依赖、纯前端静态单文件 HTML**（内置 Three.js PBR 渲染引擎、程序化法线/粗糙度贴图工厂、Web Audio 3D 恐怖声场引擎与自研 ACES/VHS 后期着色器）。
 
 ## 在线游玩
-- **Cloudflare Pages**：待部署后写入
+- **Cloudflare Pages（全球边缘加速 · 推荐）**：https://corridor-1998.pages.dev/
 - **GitHub Pages**：https://bulala20.github.io/corridor-1998/
 
 ## 游戏简介
